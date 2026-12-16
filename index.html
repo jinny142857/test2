@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>서울원광초등학교 AI·에듀테크 활용 약속</title>
+    <meta
+      name="description"
+      content="서울원광초등학교 초등학생이 디벗으로 5대 핵심 가치를 살펴보고 15가지 약속과 손글씨 서명이 담긴 Y2K 레트로 상장형 다짐서를 PNG로 내려받는 웹앱"
+    />
+    <meta property="og:title" content="서울원광초등학교 AI·에듀테크 활용 약속" />
+    <meta
+      property="og:description"
+      content="서울원광초등학교 초등학생이 디벗으로 5대 핵심 가치를 살펴보고 15가지 약속과 손글씨 서명이 담긴 Y2K 레트로 상장형 다짐서를 PNG로 내려받는 웹앱"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="desktop-shell">
+      <header class="taskbar" aria-label="진행 표시줄">
+        <div class="taskbar-brand">
+          <span class="os-dot" aria-hidden="true"></span>
+          <span class="program-title">promise.exe</span>
+        </div>
+        <div id="taskbar-progress" class="taskbar-progress" aria-live="polite">
+          여권 준비
+        </div>
+        <div id="badge-tray" class="badge-tray" aria-label="모은 배지 현황"></div>
+      </header>
+
+      <main id="stage" class="stage" aria-live="polite"></main>
+    </div>
+
+    <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+
+    <script src="./content.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
